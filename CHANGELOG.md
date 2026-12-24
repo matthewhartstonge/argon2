@@ -4,6 +4,20 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.6.8](https://github.com/matthewhartstonge/argon2/compare/v1.6.7...v1.6.8) (2026-12-24)
+
+
+### Bug Fixes
+
+* **deps:** bump golang.org/x/crypto from 0.61.0 to 0.62.0 ([#174](https://github.com/matthewhartstonge/argon2/issues/174)) ([316f339](https://github.com/matthewhartstonge/argon2/commit/316f33903f7071a8be2539156bed61436b8ab0a6))
+* **deps:** bump golangci/golangci-lint-action from 9.3.0 to 10.0.0 ([#177](https://github.com/matthewhartstonge/argon2/issues/177)) ([4ff0f91](https://github.com/matthewhartstonge/argon2/commit/4ff0f91b54e6eb4ba54243ae089c0b697fbfb4ee))
+* **deps:** bump googleapis/release-please-action from 5.0.3 to 5.0.4 ([#175](https://github.com/matthewhartstonge/argon2/issues/175)) ([156246c](https://github.com/matthewhartstonge/argon2/commit/156246cdb2b48160626492e2c0d4a93824d441d6))
+
+
+### Build System
+
+* **deps:** bump actions/create-github-app-token from 3.4.0 to 3.5.0 ([#176](https://github.com/matthewhartstonge/argon2/issues/176)) ([09ff246](https://github.com/matthewhartstonge/argon2/commit/09ff24675ce46186d8c0127962917a07dd56d539))
+
 ## [1.6.7](https://github.com/matthewhartstonge/argon2/compare/v1.6.6...v1.6.7) (2026-12-18)
 
 
